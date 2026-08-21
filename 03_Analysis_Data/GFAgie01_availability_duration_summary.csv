@@ -1,0 +1,11 @@
+metric,value
+episode_count,1825.0
+mean_duration_seconds,11678.255546593973
+median_duration_seconds,120.116
+minimum_duration_seconds,60.003
+maximum_duration_seconds,8948963.770163
+standard_deviation_seconds,252712.5432924665
+q25_duration_seconds,114.67
+q75_duration_seconds,120.126
+total_unavailable_seconds,21312816.372534
+total_unavailable_hours,5920.226770148333

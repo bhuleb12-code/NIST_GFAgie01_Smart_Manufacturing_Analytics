@@ -1,0 +1,11 @@
+test,status,details
+LOSS population valid,PASSED,"Unique LOSS events = 1,823"
+First-warning population valid,PASSED,"LOSS events with first warning = 1,822"
+First-warning coverage valid,PASSED,First-warning coverage = 99.95%
+Negative lead times absent,PASSED,Negative first-warning lead times = 0
+Pattern reliability scores valid,PASSED,All pattern reliability scores must remain between 0 and 1
+Pattern coverage valid,PASSED,Pattern LOSS coverage must remain between 0 and 100 percent
+Pattern ranks unique,PASSED,Duplicate rank values = 0
+Pattern signal paths valid,PASSED,Missing three-signal paths = 0
+Signal early-warning scores valid,PASSED,All signal early-warning scores must remain between 0 and 1
+Episode profile complete,PASSED,"Episode profiles = 1,823; LOSS events = 1,823"

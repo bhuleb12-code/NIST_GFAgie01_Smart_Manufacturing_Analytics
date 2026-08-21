@@ -1,0 +1,4 @@
+signal,records,unique_values,first_value,last_value,state_changes
+Fovr,30769,221,UNAVAILABLE,UNAVAILABLE,29619
+Sovr,6584,198,UNAVAILABLE,UNAVAILABLE,5434
+cnc_temp,5304,3,UNAVAILABLE,Unavailable,3575

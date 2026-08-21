@@ -1,0 +1,64 @@
+======================================================================
+GFAgie01 PRECURSOR PATTERN DISCRIMINATION SUMMARY
+======================================================================
+
+ANALYTICAL POPULATION
+----------------------------------------------------------------------
+Precursor records analysed : 1,151,388
+Unique LOSS events         : 1,823
+Unique precursor signals   : 22
+
+TOP DISCRIMINATIVE SIGNAL
+----------------------------------------------------------------------
+Signal                    : path_pos
+Discrimination score       : 0.9890
+LOSS event coverage        : 99.07%
+
+BEST PRECURSOR WINDOW
+----------------------------------------------------------------------
+Window                    : 300.0 seconds
+LOSS event coverage       : 100.00%
+
+TOP THREE-SIGNAL PATTERN
+----------------------------------------------------------------------
+Pattern                   : path_pos -> path_pos -> path_pos
+LOSS events represented   : 983
+LOSS event share          : 53.92%
+
+RANKING QUALITY
+----------------------------------------------------------------------
+Signals ranked            : 22
+Tied rank groups          : 1
+Tie handling              : Legitimate equal-score ranks permitted
+
+TIMESTAMP QUALITY
+----------------------------------------------------------------------
+Invalid event timestamps   : 1,124
+Missing temporal values    : 0
+
+INTEGRITY STATUS
+----------------------------------------------------------------------
+Failed tests              : 0
+Warning tests             : 1
+
+INTERPRETATION NOTE
+----------------------------------------------------------------------
+Discrimination indicates statistical association
+with availability LOSS behaviour.
+
+It does NOT establish engineering causation.
+
+High-frequency signals may reflect normal machine
+sampling behaviour and therefore require contextual
+interpretation before being treated as causal precursors.
+
+The strongest signals should therefore be evaluated
+against comparable periods of normal machine operation
+before being considered predictive indicators.
+
+NEXT ANALYTICAL QUESTION
+----------------------------------------------------------------------
+Which precursor combinations distinguish LOSS events
+from comparable periods of normal machine operation?
+
+======================================================================

@@ -1,0 +1,7 @@
+test,result,details,status
+All LOSS timestamps valid,False,2 invalid LOSS timestamps,WARNING
+All raw timestamps valid,True,0 invalid raw timestamps,PASSED
+No precursor occurs after LOSS,True,Precursor events must occur before LOSS,PASSED
+All precursor events belong to known LOSS events,True,Every precursor must map to a Step 29 LOSS event,PASSED
+Availability signal excluded from precursors,True,Target availability signal must not be counted as a precursor,PASSED
+All precursor windows valid,True,Only configured precursor windows are permitted,PASSED

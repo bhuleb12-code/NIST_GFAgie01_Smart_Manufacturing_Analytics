@@ -1,0 +1,142 @@
+======================================================================
+GFAgie01 AVAILABILITY LOSS PRECURSOR ANALYSIS
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+Raw records analysed       : 9,640,442
+Availability LOSS events  : 1,823
+Unique signals             : 26
+Precursor records          : 1,151,388
+
+PRECURSOR WINDOW SUMMARY
+----------------------------------------------------------------------
+ precursor_window_seconds  precursor_window_minutes  total_precursor_events  loss_events_with_precursors  loss_event_coverage_percent  unique_precursor_signals
+                        1                  0.016667                    4752                          437                    23.971476                        15
+                        5                  0.083333                   23441                          562                    30.828305                        22
+                       10                  0.166667                   46765                          596                    32.693363                        22
+                       30                  0.500000                  128397                          684                    37.520570                        22
+                       60                  1.000000                  370111                         1635                    89.687329                        22
+                      300                  5.000000                  577922                         1823                   100.000000                        22
+
+TOP PRECURSOR SIGNALS
+----------------------------------------------------------------------
+ precursor_window_seconds    signal  precursor_event_count  loss_events_with_precursor  mean_seconds_before_loss  median_seconds_before_loss  loss_event_coverage_percent
+                        1  path_pos                   1115                         277                  0.527848                    0.493000                    15.194734
+                        1 Xposition                    809                         188                  0.516868                    0.480000                    10.312671
+                        1 Yposition                    725                         163                  0.523188                    0.566000                     8.941306
+                        1 Zposition                    764                         162                  0.524085                    0.561500                     8.886451
+                        1 Aposition                    460                         128                  0.512396                    0.483000                     7.021393
+                        1 Cposition                    427                         119                  0.531094                    0.564000                     6.527702
+                        1      line                    203                          91                  0.428510                    0.456000                     4.991772
+                        1      Fovr                     49                          43                  0.124133                    0.000273                     2.358749
+                        1      Sovr                     41                          40                  0.037476                    0.000269                     2.194185
+                        1 execution                     40                          40                  0.033663                    0.000268                     2.194185
+                        1      mode                     39                          39                  0.019398                    0.000268                     2.139331
+                        1   program                     39                          39                  0.019398                    0.000268                     2.139331
+                        1    system                     38                          38                  0.000055                    0.000041                     2.084476
+                        1     estop                      2                           2                  0.376500                    0.376500                     0.109709
+                        1     logic                      1                           1                  0.731000                    0.731000                     0.054855
+                        5  path_pos                   5538                         352                  2.507462                    2.508000                    19.308832
+                        5 Xposition                   4190                         244                  2.514872                    2.497000                    13.384531
+                        5 Yposition                   3684                         217                  2.500468                    2.483000                    11.903456
+                        5 Zposition                   3898                         208                  2.503210                    2.490500                    11.409764
+                        5 Aposition                   2458                         208                  2.509445                    2.472500                    11.409764
+                        5 Cposition                   2272                         201                  2.525887                    2.520000                    11.025782
+                        5      line                    858                         155                  2.393972                    2.352000                     8.502468
+                        5      mode                     72                          71                  1.396715                    0.000493                     3.894679
+                        5 execution                     69                          69                  1.265906                    0.000440                     3.784970
+                        5      Fovr                    116                          68                  1.835192                    1.329659                     3.730115
+                        5      Sovr                     71                          63                  1.256965                    0.000480                     3.455842
+                        5   program                     59                          59                  0.993449                    0.000322                     3.236423
+                        5    system                     50                          50                  0.792342                    0.000043                     2.742732
+                        5     estop                     22                          22                  2.665455                    2.432500                     1.206802
+                        5     logic                     14                          13                  3.160857                    3.162500                     0.713110
+                        5  cnc_temp                     10                          10                  3.263500                    3.066500                     0.548546
+                        5     comms                     10                          10                  3.263500                    3.066500                     0.548546
+                        5 hydraulic                     10                          10                  3.263500                    3.066500                     0.548546
+                        5    motion                     10                          10                  3.263500                    3.066500                     0.548546
+                        5      move                     10                          10                  3.248900                    3.066500                     0.548546
+                        5 pneumatic                     10                          10                  3.263500                    3.066500                     0.548546
+                        5     servo                     10                          10                  3.263500                    3.066500                     0.548546
+                       10  path_pos                  10986                         396                  4.987808                    4.944500                    21.722436
+                       10 Xposition                   8493                         289                  5.046365                    5.049000                    15.852990
+                       10 Yposition                   7400                         264                  4.995959                    5.009000                    14.481624
+                       10 Aposition                   4887                         260                  4.996913                    4.967000                    14.262205
+                       10 Zposition                   7766                         248                  4.986133                    4.969500                    13.603950
+                       10 Cposition                   4550                         239                  4.984974                    5.003500                    13.110258
+                       10      line                   1621                         213                  4.775197                    4.728000                    11.684037
+                       10 execution                    116                         111                  3.799323                    3.540500                     6.088865
+                       10      Fovr                    247                         104                  4.948661                    5.504000                     5.704882
+                       10      mode                    105                         102                  3.374681                    2.874000                     5.595173
+                       10      Sovr                    103                          92                  3.279452                    2.339000                     5.046626
+                       10   program                     88                          88                  3.244938                    1.745500                     4.827208
+                       10    system                     79                          75                  3.462191                    1.819000                     4.114098
+                       10     estop                     51                          51                  5.600039                    5.700000                     2.797586
+                       10     logic                     54                          41                  6.600963                    7.673500                     2.249040
+                       10  cnc_temp                     32                          32                  6.613062                    7.787000                     1.755348
+                       10     comms                     32                          32                  6.613062                    7.787000                     1.755348
+                       10 hydraulic                     32                          32                  6.613062                    7.787000                     1.755348
+                       10    motion                     32                          32                  6.613062                    7.787000                     1.755348
+                       10 pneumatic                     32                          32                  6.613062                    7.787000                     1.755348
+                       10     servo                     32                          32                  6.613062                    7.787000                     1.755348
+                       10      move                     27                          27                  6.245444                    6.834000                     1.481075
+                       30  path_pos                  30458                         525                 14.300583                   13.992500                    28.798683
+                       30 Aposition                  13080                         424                 14.186891                   13.767500                    23.258365
+                       30 Xposition                  23464                         420                 14.272128                   13.943500                    23.038947
+                       30 Yposition                  20099                         390                 14.198507                   13.821000                    21.393308
+                       30 Zposition                  21476                         385                 14.299140                   13.993000                    21.119035
+                       30 Cposition                  12384                         369                 14.262954                   14.027000                    20.241360
+                       30      line                   4101                         347                 13.626272                   12.921000                    19.034558
+                       30 execution                    296                         272                 14.237547                   13.994000                    14.920461
+                       30      Fovr                    759                         260                 15.335044                   15.553000                    14.262205
+                       30      mode                    280                         259                 14.474788                   14.839500                    14.207351
+                       30      Sovr                    267                         240                 14.137762                   14.437000                    13.165112
+                       30   program                    236                         236                 14.612108                   15.392000                    12.945694
+                       30     estop                    202                         202                 17.430129                   18.321000                    11.080636
+                       30    system                    196                         178                 13.777036                   13.994000                     9.764125
+                       30     logic                    212                         151                 17.037528                   17.074500                     8.283050
+                       30  cnc_temp                    130                         125                 17.402708                   17.710000                     6.856829
+                       30     comms                    130                         125                 17.402708                   17.710000                     6.856829
+                       30 hydraulic                    130                         125                 17.402708                   17.710000                     6.856829
+                       30    motion                    130                         125                 17.402708                   17.710000                     6.856829
+                       30 pneumatic                    130                         125                 17.402708                   17.710000                     6.856829
+                       30     servo                    130                         125                 17.402708                   17.710000                     6.856829
+                       30      move                    107                         107                 16.835336                   17.550000                     5.869446
+                       60  path_pos                  86855                        1327                 33.513654                   35.850000                    72.792101
+                       60 Aposition                  41026                        1201                 34.441230                   36.781500                    65.880417
+                       60 Xposition                  66166                        1141                 33.360611                   35.667000                    62.589139
+                       60 Yposition                  58150                        1126                 33.562174                   35.980000                    61.766319
+                       60 Cposition                  36979                        1093                 34.092862                   36.461000                    59.956116
+                       60 Zposition                  58986                        1085                 33.099806                   35.359500                    59.517279
+                       60      line                  11939                         991                 33.642234                   36.444000                    54.360943
+                       60 execution                    943                         857                 35.799521                   38.473000                    47.010422
+                       60      Fovr                   1913                         843                 32.921595                   34.318000                    46.242457
+                       60      mode                    914                         838                 35.905618                   38.849000                    45.968184
+                       60      Sovr                    864                         803                 35.665032                   38.209000                    44.048272
+                       60   program                    805                         803                 36.579466                   39.265000                    44.048272
+                       60     estop                    778                         778                 38.139066                   39.947000                    42.676906
+                       60    system                    672                         386                 35.683983                   38.933500                    21.173889
+                       60     logic                    603                         349                 35.550032                   37.271000                    19.144268
+                       60  cnc_temp                    385                         281                 36.534105                   39.173000                    15.414152
+                       60     comms                    385                         281                 36.534105                   39.173000                    15.414152
+                       60 hydraulic                    385                         281                 36.534105                   39.173000                    15.414152
+                       60    motion                    385                         281                 36.534105                   39.173000                    15.414152
+
+PRECURSOR INTEGRITY
+----------------------------------------------------------------------
+                                            test  status                                                       details
+                       All LOSS timestamps valid WARNING                                     2 invalid LOSS timestamps
+                        All raw timestamps valid  PASSED                                      0 invalid raw timestamps
+                  No precursor occurs after LOSS  PASSED                       Precursor events must occur before LOSS
+All precursor events belong to known LOSS events  PASSED              Every precursor must map to a Step 29 LOSS event
+    Availability signal excluded from precursors  PASSED Target availability signal must not be counted as a precursor
+                     All precursor windows valid  PASSED               Only configured precursor windows are permitted
+
+INTERPRETATION NOTE
+----------------------------------------------------------------------
+Step 30 examines machine event activity occurring before observed availability LOSS events. A precursor is defined as a non-availability event occurring within one of the configured time windows before an availability LOSS.
+
+Precursor frequency and coverage describe temporal association with availability LOSS. They do not by themselves establish causation or root cause.
+
+Signals appearing frequently before availability LOSS should therefore be treated as candidate precursor signals for subsequent investigation.

@@ -1,0 +1,11 @@
+test,status,details
+Pattern data available,PASSED,"Patterns analysed = 3,060"
+LOSS population valid,PASSED,"Unique LOSS events = 1,823"
+Pattern coverage valid,PASSED,All pattern coverage percentages must remain between 0 and 100
+Early-warning scores valid,PASSED,All early-warning reliability scores must be between 0 and 1
+Lead times valid,PASSED,Negative median precursor lead times = 0
+Pattern ranks unique,PASSED,Duplicate rank values = 0
+Window coverage valid,PASSED,Window LOSS coverage remains between 0 and 100 percent
+Temporal analytical field complete,PASSED,Missing seconds_before_loss values = 0
+Pattern signal paths valid,PASSED,Missing three-signal paths = 0
+Expected warning windows represented,PASSED,Windows represented = 6; expected = 6

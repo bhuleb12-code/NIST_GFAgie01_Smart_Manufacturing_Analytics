@@ -1,0 +1,86 @@
+======================================================================
+GFAgie01 EVENT / STATE ANALYTICAL SUMMARY
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+Records loaded from combined file : 9,640,442
+Records analysed                  : 9,640,442
+Expected records                  : 9,640,442
+Unique signals                    : 26
+Total state transitions            : 9,604,377
+
+AVAILABILITY
+----------------------------------------------------------------------
+Availability transitions           : 3,652
+
+previous_value       value               transition  transition_count
+     AVAILABLE UNAVAILABLE AVAILABLE -> UNAVAILABLE              1826
+   UNAVAILABLE   AVAILABLE UNAVAILABLE -> AVAILABLE              1826
+
+ESTOP / AVAILABILITY
+----------------------------------------------------------------------
+estop_value availability_value  occurrences
+UNAVAILABLE        UNAVAILABLE         2978
+      ARMED          AVAILABLE         1825
+      ARMED        UNAVAILABLE            1
+
+TOP MACHINE-STATE TRANSITIONS
+----------------------------------------------------------------------
+   signal previous_value       value  transition_count
+hydraulic         Normal Unavailable              1767
+     move         NORMAL UNAVAILABLE              1763
+     move    UNAVAILABLE      NORMAL              1762
+pneumatic         Normal Unavailable              1755
+    comms         Normal Unavailable              1752
+hydraulic    Unavailable      Normal              1733
+    logic    Unavailable      Normal              1727
+pneumatic    Unavailable      Normal              1721
+    comms    Unavailable      Normal              1718
+    servo         Normal Unavailable              1709
+    logic         Normal Unavailable              1677
+    servo    Unavailable      Normal              1675
+   motion         Normal Unavailable              1661
+   motion    Unavailable      Normal              1627
+   system    Unavailable      Normal              1497
+   system         Normal Unavailable              1483
+     line              9          10              1473
+     line              0 UNAVAILABLE              1449
+     line    UNAVAILABLE           0              1447
+execution          READY UNAVAILABLE              1446
+
+SYNCHRONIZED STATE-CHANGE WINDOWS
+----------------------------------------------------------------------
+Windows containing 2+ transitions: 11,775
+
+ transition_id                     window_start                       window_end  transition_count                          signals  window_duration_seconds
+         12048 2016-09-28 12:52:59.755000+00:00 2016-09-28 18:40:47.433000+00:00             80748             execution|line|logic             20867.678000
+         12050 2016-09-28 19:08:34.761000+00:00 2016-09-28 21:15:32.529000+00:00             33416                   execution|line              7617.768000
+         11143 2016-06-14 16:48:13.419885+00:00 2016-06-14 17:55:05.818701+00:00              9970                       line|logic              4012.398816
+          6536 2016-05-23 16:34:08.481447+00:00 2016-05-23 16:48:55.096224+00:00              5667                       line|logic               886.614777
+         12046 2016-09-28 11:29:42.716000+00:00 2016-09-28 12:30:27.182000+00:00              5627             execution|line|logic              3644.466000
+          7041 2016-05-25 18:10:46.962306+00:00 2016-05-25 18:36:09.791307+00:00              5139             execution|line|logic              1522.829001
+         10834 2016-06-13 20:09:45.697101+00:00 2016-06-13 20:27:04.713238+00:00              3564       execution|line|mode|system              1039.016137
+         11149 2016-06-14 18:10:22.780721+00:00 2016-06-14 18:27:08.498384+00:00              3503                             line              1005.717663
+          6207 2016-05-20 14:26:09.337099+00:00 2016-05-20 14:34:42.068095+00:00              3313        execution|line|logic|mode               512.730996
+          7936 2016-05-27 12:52:27.391768+00:00 2016-05-27 13:15:06.825670+00:00              2513              execution|line|mode              1359.433902
+          6868 2016-05-24 14:15:58.710958+00:00 2016-05-24 14:22:50.574542+00:00              2399        execution|line|logic|mode               411.863584
+         10805 2016-06-13 18:19:29.152579+00:00 2016-06-13 18:29:51.536180+00:00              2000             execution|line|logic               622.383601
+          7565 2016-05-26 14:01:38.008058+00:00 2016-05-26 14:17:46.724193+00:00              1962        execution|line|logic|mode               968.716135
+         10806 2016-06-13 18:54:38.284969+00:00 2016-06-13 19:04:11.583689+00:00              1912             execution|line|logic               573.298720
+          6209 2016-05-20 14:40:18.108912+00:00 2016-05-20 14:45:18.510784+00:00              1850        execution|line|logic|mode               300.401872
+          6201 2016-05-20 12:07:17.520196+00:00 2016-05-20 12:11:27.123815+00:00              1630 execution|line|logic|mode|system               249.603619
+          6527 2016-05-23 15:31:27.277476+00:00 2016-05-23 15:34:50.920264+00:00              1273             execution|line|logic               203.642788
+          6802 2016-05-24 10:16:48.458833+00:00 2016-05-24 10:20:03.878535+00:00              1198              execution|line|mode               195.419702
+          9851 2016-06-06 12:42:13.237325+00:00 2016-06-06 12:50:57.787508+00:00              1168                       line|logic               524.550183
+          9859 2016-06-06 13:22:16.800307+00:00 2016-06-06 13:30:48.467336+00:00              1168                       line|logic               511.667029
+
+ESTOP TRANSITIONS
+----------------------------------------------------------------------
+ESTOP state transitions            : 3,650
+
+
+ASSET EVENT CONTEXT
+----------------------------------------------------------------------
+Asset events                       : 2,298
+Context observations               : 802,840

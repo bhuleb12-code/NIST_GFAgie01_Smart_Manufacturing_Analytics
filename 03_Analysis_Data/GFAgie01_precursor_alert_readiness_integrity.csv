@@ -1,0 +1,12 @@
+test,status,details
+LOSS population valid,PASSED,"Unique LOSS events = 1,823"
+First-warning population valid,PASSED,"LOSS events with first warning = 1,823"
+First-warning coverage valid,PASSED,First-warning coverage = 100.00%
+Negative lead times absent,PASSED,Negative first-warning lead times = 0
+Alert readiness scores valid,PASSED,Invalid event alert readiness scores = 0
+Signal readiness scores valid,PASSED,Invalid signal readiness scores = 0
+Pattern readiness scores valid,PASSED,Invalid pattern readiness scores = 0
+Window coverage valid,PASSED,Invalid window coverage values = 0
+Event alert ranks unique,PASSED,Duplicate event alert ranks = 0
+Pattern alert ranks unique,PASSED,Duplicate pattern alert ranks = 0
+Expected warning windows represented,PASSED,Windows represented = 6; expected = 6

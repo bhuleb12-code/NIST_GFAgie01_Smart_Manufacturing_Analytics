@@ -1,0 +1,44 @@
+======================================================================
+GFAgie01 PREDICTIVE ALERT MODEL VALIDATION
+STEP 38
+======================================================================
+
+LOSS observations                : 1,823
+Normal observations              : 218
+
+ROC-AUC                           : 1.000000
+PR-AUC                            : 1.000000
+
+Best F1 threshold                : 0.10
+Best F1 score                    : 1.000000
+Best balanced accuracy           : 1.000000
+Best MCC                          : 1.000000
+
+BEST-F1 CONFUSION MATRIX
+----------------------------------------------------------------------
+True positives                   : 1,823
+False positives                  : 0
+True negatives                   : 218
+False negatives                  : 0
+
+Sensitivity                       : 1.000000
+Specificity                       : 1.000000
+Precision                         : 1.000000
+
+Best warning window              : 1.0 seconds
+Best window discrimination       : 0.760285
+
+Top discriminating signal        : execution
+Top signal discrimination        : 0.770491
+
+Top discriminating pattern       : path_pos -> path_pos -> path_pos
+Top pattern discrimination       : 0.539221
+
+Strong signals                   : 14
+Strong patterns                  : 2
+
+Integrity failures               : 0
+
+======================================================================
+STEP 38 COMPLETE
+======================================================================

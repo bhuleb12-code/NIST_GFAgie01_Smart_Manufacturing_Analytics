@@ -1,0 +1,2 @@
+threshold,true_positive,false_positive,true_negative,false_negative,sensitivity,specificity,precision,f1_score,balanced_accuracy,matthews_correlation
+0.1,1823,0,218,0,1.0,1.0,1.0,1.0,1.0,1.0

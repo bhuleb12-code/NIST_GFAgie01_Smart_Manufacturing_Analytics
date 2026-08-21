@@ -1,0 +1,10 @@
+test,status,details
+No availability signal included,PASSED,Availability signal excluded from discrimination analysis
+No missing signal values,PASSED,Missing signal values = 0
+No missing LOSS identifiers,PASSED,Missing LOSS identifiers = 0
+Discrimination scores valid,PASSED,All signal discrimination scores must be between 0 and 1
+Coverage percentages valid,PASSED,Coverage must remain between 0 and 100 percent
+Valid signal ranking,PASSED,Signals ranked = 22; tied rank groups = 1; ties are permitted
+Timestamp quality,WARNING,"Invalid precursor timestamps = 1,124; seconds_before_loss remains the primary temporal analytical field"
+Temporal analytical field complete,PASSED,Missing seconds_before_loss values = 0
+LOSS event population valid,PASSED,"Unique LOSS events represented = 1,823"

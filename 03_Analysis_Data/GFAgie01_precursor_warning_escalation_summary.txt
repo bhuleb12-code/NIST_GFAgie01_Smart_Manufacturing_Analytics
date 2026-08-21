@@ -1,0 +1,29 @@
+NIST SMART MANUFACTURING TEST BED
+GFAgie01 PRECURSOR WARNING ESCALATION & EPISODE VALIDATION ANALYSIS
+STEP 35
+
+Precursor records analysed : 1,151,388
+Sequence records analysed  : 1,150,264
+Unique LOSS events         : 1,823
+LOSS events with first warning : 1,822
+First-warning coverage     : 99.95%
+Unique warning patterns    : 3,060
+High-confidence patterns  : 0
+Top escalation pattern    : logic -> pneumatic -> hydraulic
+Top pattern LOSS coverage : 50.80%
+Top pattern median lead   : 250.012 seconds
+Top pattern reliability  : 0.4388
+Top escalation signal    : cnc_temp
+Top signal LOSS coverage : 92.38%
+Top signal median lead   : 237.675 seconds
+Median first-warning lead : 246.578 seconds
+Mean first-warning lead   : 215.852 seconds
+Integrity failures        : 0
+Integrity warnings        : 0
+
+OPERATIONAL WARNING TIER DISTRIBUTION
+                        warning_tier  loss_event_count  median_first_warning_lead_seconds  mean_first_warning_lead_seconds  median_precursor_signal_count  mean_precursor_event_count  loss_event_share_percent
+             TIER_1_EARLY_INDICATION              1498                           252.1730                       253.094013                           22.0                  615.347130                 82.172244
+         TIER_2_ESCALATING_CONDITION                76                            84.8165                        86.838714                           13.0                  660.578947                  4.168952
+TIER_3_HIGH_CONFIDENCE_IMMINENT_LOSS               248                            30.5585                        30.437296                           22.0                  723.354839                 13.603950
+             NO_IDENTIFIABLE_PATTERN                 1                                NaN                              NaN                            1.0                    2.000000                  0.054855

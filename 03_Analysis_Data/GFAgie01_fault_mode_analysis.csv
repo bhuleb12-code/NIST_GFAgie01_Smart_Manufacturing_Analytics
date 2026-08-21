@@ -1,0 +1,5 @@
+operating_mode,fault_count,fault_share_percent
+UNKNOWN,1607,65.62
+MANUAL,413,16.86
+AUTOMATIC,377,15.39
+MANUAL_DATA_INPUT,52,2.12

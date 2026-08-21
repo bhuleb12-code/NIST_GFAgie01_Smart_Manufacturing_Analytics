@@ -1,0 +1,3 @@
+event_type,previous_value,value,event_count,event_share_percent
+LOSS,AVAILABLE,UNAVAILABLE,1826,50.0
+RECOVERY,UNAVAILABLE,AVAILABLE,1826,50.0

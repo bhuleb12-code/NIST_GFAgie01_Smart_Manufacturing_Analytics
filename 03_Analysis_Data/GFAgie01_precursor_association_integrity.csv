@@ -1,0 +1,9 @@
+test,status,details
+No availability signal included,PASSED,Availability signal excluded from association analysis
+Association ranks unique,PASSED,Signals ranked = 22
+Association scores within valid range,PASSED,Composite score must be between 0 and 1
+Coverage percentages valid,PASSED,Coverage must be between 0 and 100 percent
+No negative precursor counts,PASSED,Precursor event counts must not be negative
+All precursor signals identified,PASSED,Missing signal values = 0
+All precursor LOSS identifiers valid,PASSED,Missing LOSS identifiers = 0
+Precursor timestamp quality,WARNING,"Invalid precursor timestamps = 1,124"

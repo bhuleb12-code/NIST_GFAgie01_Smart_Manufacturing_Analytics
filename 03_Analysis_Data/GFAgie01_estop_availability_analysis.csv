@@ -1,0 +1,4 @@
+estop_value,availability_value,occurrences
+UNAVAILABLE,UNAVAILABLE,2978
+ARMED,AVAILABLE,1825
+ARMED,UNAVAILABLE,1

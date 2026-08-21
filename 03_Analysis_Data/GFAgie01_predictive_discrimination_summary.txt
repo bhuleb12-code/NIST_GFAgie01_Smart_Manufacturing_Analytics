@@ -1,0 +1,43 @@
+======================================================================
+GFAgie01 PRECURSOR PREDICTIVE DISCRIMINATION ANALYSIS
+STEP 37
+======================================================================
+
+LOSS events analysed              : 1,823
+Valid precursor records          : 1,151,388
+Normal reference windows         : 218
+
+TOP DISCRIMINATING SIGNAL
+----------------------------------------------------------------------
+Signal                            : execution
+Discrimination score              : 0.770491
+LOSS occurrence rate              : 0.990675
+Normal occurrence rate            : 0.220183
+LOSS / normal lift                : 4.499314
+
+TOP DISCRIMINATING PATTERN
+----------------------------------------------------------------------
+Pattern                           : path_pos -> path_pos -> path_pos
+Discrimination score              : 0.539221
+LOSS occurrence rate              : 0.539221
+Normal occurrence rate            : 0.000000
+LOSS / normal lift                : inf
+
+BEST DISCRIMINATING WARNING WINDOW
+----------------------------------------------------------------------
+Warning window                    : 1.0 seconds
+Discrimination score              : 0.760285
+LOSS window rate                  : 0.239715
+Normal window rate                : 1.000000
+
+INTERPRETATION
+----------------------------------------------------------------------
+Discrimination score represents separation between LOSS and non-LOSS reference populations.
+It is not a probability of machine failure.
+Lift represents the ratio of LOSS occurrence rate to non-LOSS occurrence rate.
+
+Integrity failures                 : 0
+
+======================================================================
+STEP 37 COMPLETE
+======================================================================

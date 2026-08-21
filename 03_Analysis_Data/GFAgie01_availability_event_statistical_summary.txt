@@ -1,0 +1,85 @@
+======================================================================
+GFAgie01 AVAILABILITY EVENT STATISTICAL ANALYSIS
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+Records analysed              : 9,640,442
+Expected Step 26 records     : 9,640,442
+Availability events           : 3,652
+Step 26 availability records  : 2
+Availability-loss events      : 1,826
+Availability-recovery events  : 1,826
+
+EVENT-LEVEL STATISTICAL ANALYSIS
+----------------------------------------------------------------------
+State association tests       : 97
+Uncorrected significant tests : 45
+Bonferroni-significant tests  : 38
+
+STATISTICAL RELIABILITY
+----------------------------------------------------------------------
+Availability event sample size is sufficient for initial event-level statistical screening.
+
+STRONGEST ASSOCIATION BY EFFECT SIZE
+----------------------------------------------------------------------
+Signal                       : execution
+State                        : UNAVAILABLE
+Cramer's V                   : 1.000000
+Fisher p-value               : 0
+Odds ratio                   : inf
+
+TOP PRECURSOR TRANSITIONS
+----------------------------------------------------------------------
+   signal                                                    transition  precursor_occurrences  unique_availability_events  mean_offset_seconds  median_offset_seconds  event_coverage_percent
+     line                                              UNAVAILABLE -> 0                    587                         587           -38.915004               -41.3840               32.146769
+execution                                          UNAVAILABLE -> READY                    586                         586           -38.913169               -41.4125               32.092004
+     mode                                      UNAVAILABLE -> AUTOMATIC                    373                         373           -38.584453               -40.0900               20.427163
+   system                                         Unavailable -> Normal                    223                         223           -30.460620               -30.1330               12.212486
+     mode                                         UNAVAILABLE -> MANUAL                    220                         220           -38.422524               -40.2565               12.048193
+     move                                         UNAVAILABLE -> NORMAL                    209                         209           -29.623016               -28.9670               11.445783
+hydraulic                                         Unavailable -> Normal                    205                         205           -28.625587               -27.6210               11.226725
+    comms                                         Unavailable -> Normal                    202                         202           -28.263432               -26.8860               11.062432
+   motion                                         Unavailable -> Normal                    202                         202           -28.287724               -26.4805               11.062432
+    servo                                         Unavailable -> Normal                    201                         201           -28.278897               -26.7020               11.007667
+pneumatic                                         Unavailable -> Normal                    199                         199           -28.147851               -26.2590               10.898138
+    logic                                         Unavailable -> Normal                    187                         187           -28.238109               -26.7020               10.240964
+execution                                         UNAVAILABLE -> ACTIVE                    172                         172           -36.482581               -37.8160                9.419496
+     mode                              UNAVAILABLE -> MANUAL_DATA_INPUT                    170                         170           -37.482276               -41.1380                9.309967
+  program                            UNAVAILABLE -> TNC:\BRIAN\WARMUP.H                    163                         163           -40.188049               -41.5750                8.926616
+  program                          UNAVAILABLE -> TNC:\BRIAN\018-2274.H                    106                         106           -28.683755               -27.8150                5.805038
+  program UNAVAILABLE -> TNC:\BRIAN\Renforced cone-shutter plate base.H                     74                          74           -41.507977               -44.6075                4.052574
+execution                                               READY -> ACTIVE                     68                          62           -33.323078               -36.9350                3.395400
+     line                                                       9 -> 10                     68                          62           -32.857118               -35.7920                3.395400
+     line                                                       10 -> 7                     67                          61           -34.978522               -40.1530                3.340635
+
+TOP PRE-EVENT MACHINE STATES
+----------------------------------------------------------------------
+   signal   pre_state  loss_event_count  signal_total_loss_events  loss_event_share_percent
+    comms Unavailable               215                       299                 71.906355
+    comms      Normal                84                       299                 28.093645
+execution UNAVAILABLE              1808                      1808                100.000000
+hydraulic Unavailable               215                       299                 71.906355
+hydraulic      Normal                84                       299                 28.093645
+     line UNAVAILABLE              1808                      1808                100.000000
+    logic Unavailable               215                       366                 58.743169
+    logic      Normal                97                       366                 26.502732
+    logic     Warning                31                       366                  8.469945
+    logic       Fault                23                       366                  6.284153
+     mode UNAVAILABLE              1809                      1809                100.000000
+   motion Unavailable               215                       299                 71.906355
+   motion      Normal                84                       299                 28.093645
+     move UNAVAILABLE              1725                      1725                100.000000
+pneumatic Unavailable               215                       299                 71.906355
+pneumatic      Normal                84                       299                 28.093645
+  program UNAVAILABLE              1808                      1808                100.000000
+    servo Unavailable               215                       299                 71.906355
+    servo      Normal                84                       299                 28.093645
+   system Unavailable               253                       404                 62.623762
+   system      Normal                85                       404                 21.039604
+   system       Fault                66                       404                 16.336634
+
+INTERPRETATION NOTE
+----------------------------------------------------------------------
+These analyses identify statistical associations and temporal precursor patterns. They do not establish causation. A state transition occurring before an availability loss should be treated as a candidate precursor rather than proof that the transition caused the availability loss.
+Effect sizes based on very small numbers of availability events can appear artificially extreme. Statistical interpretation should therefore be based on adequate event counts and should be reconciled against upstream analytical layers.

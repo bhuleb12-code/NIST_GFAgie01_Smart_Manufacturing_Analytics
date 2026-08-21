@@ -1,0 +1,28 @@
+NIST SMART MANUFACTURING TEST BED
+GFAgie01 PRECURSOR SEQUENCE & ESCALATION ANALYSIS
+STEP 32
+
+Input precursor records: 1,151,388
+Valid sequence records: 1,150,264
+Unique LOSS events represented: 1,823
+Unique precursor signals: 22
+Unique precursor windows: 6
+
+Top first precursor signal: system
+Top last precursor signal: Aposition
+Most frequent precursor transition: path_pos -> path_pos
+Most frequent transition count: 159,025
+Most frequent complete precursor path: servo -> logic -> system -> pneumatic -> hydraulic -> cnc_temp -> motion -> comms -> cnc_temp -> servo -> logic -> pneumatic -> hydraulic -> motion -> move -> comms -> system -> estop -> program -> execution -> mode -> line -> Fovr -> path_pos -> Sovr -> Xposition -> Yposition -> Zposition -> Cposition -> Aposition
+Most frequent path LOSS events: 2
+
+TIMESTAMP QUALITY
+Invalid LOSS timestamps: 0
+Invalid event timestamps: 1,124
+
+OUTPUT DATASETS
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_precursor_sequence_analysis.csv
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_precursor_signal_transitions.csv
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_first_precursor_signal_analysis.csv
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_last_precursor_signal_analysis.csv
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_precursor_escalation_paths.csv
+C:\Users\Hp\Desktop\NM\NIST_Smart_Manufacturing_Test_Bed\03_Analysis_Data\GFAgie01_precursor_sequence_integrity.csv

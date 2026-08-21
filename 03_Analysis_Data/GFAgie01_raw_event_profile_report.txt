@@ -1,0 +1,28 @@
+======================================================================
+GFAgie01 RAW EVENT PROFILE SUMMARY
+======================================================================
+Raw files analysed   : 1,133
+Raw records analysed : 9,640,442
+Unique signals       : 26
+State transitions    : 9,604,658
+First timestamp      : 2016-05-02 05:00:00+00:00
+Last timestamp       : 2020-05-13 19:03:34.078129+00:00
+
+INGESTION FORMAT SUMMARY
+----------------------------------------------------------------------
+3-field records      : 9,593,762
+Extended records     : 46,680
+Invalid records      : 0
+
+TOP SIGNALS BY RECORD COUNT
+----------------------------------------------------------------------
+path_pos                 | records=2338335  | values=1523561 | dominant=-2.3529200000 -12.1500900000 9.1325300000
+Xposition                | records=1790145  | values=666400 | dominant=33.69547
+Yposition                | records=1595623  | values=616017 | dominant=-38.69783
+Zposition                | records=1528274  | values=549442 | dominant=20.37543
+Aposition                | records=1026084  | values=238912 | dominant=-0.0002
+Cposition                | records=945779   | values=153202 | dominant=0
+line                     | records=293591   | values=144914 | dominant=UNAVAILABLE
+Fovr                     | records=30769    | values=221   | dominant=UNAVAILABLE
+logic                    | records=8643     | values=5     | dominant=Normal
+execution                | records=7851     | values=4     | dominant=UNAVAILABLE

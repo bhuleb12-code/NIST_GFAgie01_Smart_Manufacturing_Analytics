@@ -1,0 +1,7 @@
+signal,severity,event_count
+logic,NORMAL,3900
+system,NORMAL,2932
+logic,FAULT,1244
+system,FAULT,1205
+logic,WARNING,521
+system,WARNING,1

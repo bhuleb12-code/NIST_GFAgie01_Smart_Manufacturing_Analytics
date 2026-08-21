@@ -1,0 +1,8 @@
+test,status,details
+No availability signal included,PASSED,Availability signal excluded from sequence analysis
+Precursor events chronologically ordered,PASSED,Events are ordered chronologically within each LOSS event
+No negative transition gaps,PASSED,Negative gaps detected = 0
+Sequence positions valid,PASSED,Invalid sequence positions = 0
+LOSS events represented in sequences,PASSED,LOSS events without precursor sequence = 0
+Each LOSS has first precursor,PASSED,"LOSS events with first precursor = 1,823; LOSS events represented = 1,823"
+Each LOSS has last precursor,PASSED,"LOSS events with last precursor = 1,823; LOSS events represented = 1,823"

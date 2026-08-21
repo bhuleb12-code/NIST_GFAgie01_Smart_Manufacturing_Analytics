@@ -1,0 +1,144 @@
+GFAgie01 FAULT CODE INTERPRETATION REPORT
+============================================================
+
+DATASET OVERVIEW
+Unique fault codes analysed: 68
+Sequence records analysed: 2,449
+Progression relationships analysed: 284
+
+TOP INVESTIGATION PRIORITY FAULTS
+------------------------------------------------------------
+Fault code: 81000046
+  Occurrences: 1,085
+  Episodes: 168
+  Average progression risk: 73.906
+  High-risk share: 68.38%
+  Investigation priority: 85.102
+  Operational role: HIGH_RISK_ENTRY
+  Most common next fault: 81000046
+
+Fault code: 26
+  Occurrences: 357
+  Episodes: 4
+  Average progression risk: 93.598
+  High-risk share: 100.00%
+  Investigation priority: 61.692
+  Operational role: RECURRING_HIGH_RISK
+  Most common next fault: 26
+
+Fault code: 1082
+  Occurrences: 96
+  Episodes: 2
+  Average progression risk: 93.775
+  High-risk share: 100.00%
+  Investigation priority: 50.857
+  Operational role: RECURRING_HIGH_RISK
+  Most common next fault: 1082
+
+Fault code: 91
+  Occurrences: 25
+  Episodes: 2
+  Average progression risk: 95.497
+  High-risk share: 100.00%
+  Investigation priority: 46.635
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 81000046
+
+Fault code: 3AA
+  Occurrences: 285
+  Episodes: 104
+  Average progression risk: 70.947
+  High-risk share: 61.42%
+  Investigation priority: 46.133
+  Operational role: HIGH_RISK_ENTRY
+  Most common next fault: 3AA
+
+Fault code: 84
+  Occurrences: 26
+  Episodes: 3
+  Average progression risk: 90.742
+  High-risk share: 100.00%
+  Investigation priority: 45.203
+  Operational role: RECURRING_HIGH_RISK
+  Most common next fault: 84
+
+Fault code: 81000199
+  Occurrences: 34
+  Episodes: 8
+  Average progression risk: 88.654
+  High-risk share: 93.55%
+  Investigation priority: 44.701
+  Operational role: RECURRING_HIGH_RISK
+  Most common next fault: 81000199
+
+Fault code: 15C1
+  Occurrences: 4
+  Episodes: 3
+  Average progression risk: 92.033
+  High-risk share: 100.00%
+  Investigation priority: 44.592
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 81000046
+
+Fault code: 1E87
+  Occurrences: 18
+  Episodes: 4
+  Average progression risk: 89.735
+  High-risk share: 88.89%
+  Investigation priority: 44.262
+  Operational role: RECURRING_HIGH_RISK
+  Most common next fault: 1E87
+
+Fault code: 3D51
+  Occurrences: 1
+  Episodes: 1
+  Average progression risk: 93.781
+  High-risk share: 100.00%
+  Investigation priority: 44.056
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 1082
+
+Fault code: 4B24
+  Occurrences: 1
+  Episodes: 1
+  Average progression risk: 93.233
+  High-risk share: 100.00%
+  Investigation priority: 43.916
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: B6
+
+Fault code: 90
+  Occurrences: 5
+  Episodes: 2
+  Average progression risk: 91.882
+  High-risk share: 100.00%
+  Investigation priority: 43.688
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 84
+
+Fault code: 32
+  Occurrences: 3
+  Episodes: 1
+  Average progression risk: 90.671
+  High-risk share: 100.00%
+  Investigation priority: 43.631
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 36
+
+Fault code: 1312
+  Occurrences: 5
+  Episodes: 2
+  Average progression risk: 90.002
+  High-risk share: 100.00%
+  Investigation priority: 43.531
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 1312
+
+Fault code: 810001EA
+  Occurrences: 3
+  Episodes: 3
+  Average progression risk: 89.249
+  High-risk share: 100.00%
+  Investigation priority: 43.307
+  Operational role: HIGH_RISK_CONCENTRATED
+  Most common next fault: 26

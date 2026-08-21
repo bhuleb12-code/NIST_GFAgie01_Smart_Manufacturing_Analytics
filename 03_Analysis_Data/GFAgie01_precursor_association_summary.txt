@@ -1,0 +1,26 @@
+NIST SMART MANUFACTURING TEST BED
+GFAgie01 PRECURSOR SIGNAL ASSOCIATION ANALYSIS
+STEP 31
+
+Precursor records analysed : 1,151,388
+Unique LOSS events represented : 1,823
+Unique precursor signals : 22
+Unique precursor windows : 6
+Invalid precursor timestamps : 1,124
+
+TOP PRECURSOR SIGNAL
+--------------------
+Signal : path_pos
+Association score : 0.9705
+LOSS coverage : 99.07%
+
+INTERPRETATION
+--------------
+The association score is a ranking metric constructed from LOSS coverage, precursor frequency and temporal proximity.
+It identifies signals that deserve further investigation as potential availability-loss precursors.
+The score does not establish causation.
+
+DATA QUALITY
+------------
+Invalid precursor timestamps : 1,124
+Any warnings should be investigated before causal interpretation.

@@ -1,0 +1,8 @@
+signal,post_state,loss_event_count,signal_total_loss_events,loss_event_share_percent
+comms,Unavailable,38,38,100.0
+hydraulic,Unavailable,38,38,100.0
+logic,Unavailable,38,38,100.0
+motion,Unavailable,38,38,100.0
+move,UNAVAILABLE,38,38,100.0
+pneumatic,Unavailable,38,38,100.0
+servo,Unavailable,38,38,100.0

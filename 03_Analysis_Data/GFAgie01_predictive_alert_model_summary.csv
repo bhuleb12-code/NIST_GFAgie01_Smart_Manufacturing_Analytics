@@ -1,0 +1,15 @@
+metric,value
+LOSS observations,1823
+Normal observations,218
+ROC_AUC,1.0
+PR_AUC,1.0
+Best_F1_threshold,0.1
+Best_F1,1.0
+Best_balanced_accuracy,1.0
+Best_MCC,1.0
+Best_window,1.0
+Best_window_discrimination,0.760285
+Top_signal,execution
+Top_signal_discrimination,0.770491
+Top_pattern,path_pos -> path_pos -> path_pos
+Top_pattern_discrimination,0.539221

@@ -1,0 +1,11 @@
+test,status,details
+LOSS population valid,PASSED,"LOSS observations = 1,823"
+Normal population valid,PASSED,Normal observations = 218
+Signal discrimination scores valid,PASSED,Signal discrimination scores remain within 0-1
+Pattern discrimination scores valid,PASSED,Pattern discrimination scores remain within 0-1
+Window discrimination scores valid,PASSED,Window discrimination scores remain within 0-1
+Predictive alert scores valid,PASSED,Event predictive scores remain within 0-1
+Threshold range valid,PASSED,All thresholds remain within 0-1
+Event ranks unique,PASSED,Predictive alert ranks are unique
+Threshold metrics valid,PASSED,F1 scores remain within 0-1
+Confusion matrix valid,PASSED,Confusion matrix accounts for all observations

@@ -25,3 +25,13 @@ README.md # ensures the master branch read me file is not overwritten on syncs
 Network Trash Folder
 Temporary Items
 .apdisk
+__pycache__/ 
+~$*.doc 
+~$*.docx 
+~$*.xlsx
+*.twbr
+03_Analysis_Data/GFAgie01_combined_raw_events.csv
+03_Analysis_Data/GFAgie01_availability_loss_precursors.csv
+03_Analysis_Data/GFAgie01_precursor_sequence_analysis.csv
+03_Analysis_Data/GFAgie01_precursor_signal_transitions.csv
+03_Analysis_Data/GFAgie01_signal_value_profile.csv

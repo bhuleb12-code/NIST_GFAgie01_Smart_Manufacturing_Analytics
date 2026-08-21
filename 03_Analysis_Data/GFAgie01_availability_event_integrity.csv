@@ -1,0 +1,7 @@
+test,result,details,status
+All availability timestamps valid,True,0 invalid timestamps,PASSED
+LOSS and RECOVERY counts balanced,True,"LOSS=1,826; RECOVERY=1,826",PASSED
+Every LOSS has a matching RECOVERY,False,1 unmatched LOSS events,WARNING
+Every RECOVERY has a matching LOSS,False,1 unmatched RECOVERY events,WARNING
+All episode durations positive,True,Duration must be greater than zero,PASSED
+Episodes equal LOSS events,False,"Episodes=1,825; LOSS=1,826",WARNING

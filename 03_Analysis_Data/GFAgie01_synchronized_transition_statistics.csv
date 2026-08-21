@@ -1,0 +1,2 @@
+synchronized_windows,mean_transitions_per_window,median_transitions_per_window,maximum_transitions_per_window,mean_window_duration_seconds,median_window_duration_seconds
+11775,28.999745222929935,5.0,80748,10.304266812569002,0.160489

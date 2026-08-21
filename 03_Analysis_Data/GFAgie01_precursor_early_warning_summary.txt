@@ -1,0 +1,33 @@
+NIST SMART MANUFACTURING TEST BED
+GFAgie01 PRECURSOR PATTERN EARLY-WARNING RELIABILITY ANALYSIS
+STEP 34
+
+Precursor records analysed : 1,151,388
+Sequence records analysed  : 1,150,264
+Unique LOSS events         : 1,823
+Unique precursor patterns  : 3,060
+Unique precursor signals   : 22
+
+TOP EARLY-WARNING PATTERN
+Pattern                    : logic -> pneumatic -> hydraulic
+LOSS coverage              : 50.80%
+Median lead time           : 250.012 seconds
+Mean lead time             : 247.206 seconds
+Lead-time consistency      : 86.38%
+Early-warning score        : 0.6787
+Early-warning strength     : HIGH
+
+TOP EARLY-WARNING SIGNAL
+Signal                     : cnc_temp
+LOSS coverage              : 92.38%
+Median lead time           : 237.675 seconds
+Early-warning score        : 0.9529
+Early-warning strength     : VERY HIGH
+
+BEST WARNING WINDOW
+Window                     : 300.0 seconds
+LOSS coverage              : 100.00%
+Median lead time           : 36.111 seconds
+
+Integrity failures         : 0
+Integrity warnings         : 0

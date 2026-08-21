@@ -1,0 +1,2 @@
+machine,observation_seconds,available_seconds,unavailable_seconds,ready_seconds,active_seconds,interrupted_state_seconds,interrupted_active_seconds,active_periods,automatic_active_seconds,manual_active_seconds,manual_data_input_seconds,faults,warnings,events_total,events_per_active_hour,utilization_percent,ready_percent_of_available,event_associated_active_seconds,event_associated_active_percent
+GFAgie01,58535.96372,0,0,22062.487191,1342.460776,18.083953,9.151257,17,1236.004512,9.802795,96.653469,8,2,10,26.816425957163315,,,1037.69702,77.29812584110839

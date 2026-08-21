@@ -1,0 +1,11 @@
+test,status,details
+LOSS population valid,PASSED,"Unique LOSS events = 1,823"
+Precursor population valid,PASSED,"Valid precursor records = 1,151,388"
+Normal reference population valid,PASSED,Normal reference windows = 218
+Signal discrimination profile valid,PASSED,Signals evaluated = 26
+Pattern discrimination profile valid,PASSED,"Patterns evaluated = 4,322"
+Signal discrimination scores valid,PASSED,Missing signal discrimination scores = 0
+Pattern discrimination scores valid,PASSED,Missing pattern discrimination scores = 0
+Window discrimination scores valid,PASSED,Missing window discrimination scores = 0
+Signal ranks unique,PASSED,Duplicate signal ranks = 0
+Pattern ranks unique,PASSED,Duplicate pattern ranks = 0

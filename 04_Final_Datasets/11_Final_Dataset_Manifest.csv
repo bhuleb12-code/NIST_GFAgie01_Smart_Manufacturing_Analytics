@@ -1,0 +1,29 @@
+dataset,rows,columns,column_list
+02_Availability_Episodes.csv,1825,12,availability_episode_id | loss_event_id | recovery_event_id | loss_timestamp | recovery_timestamp | loss_state | recovery_state | unavailable_duration_seconds | unavailable_duration_minutes | unavailable_duration_hours | episode_status | duration_category
+05_Fault_Events.csv,242,7,episode_id | episode_start | episode_end | fault_count | unique_fault_codes | episode_duration_minutes | episode_type
+06_Fault_Codes.csv,68,4,diagnostic_code | diagnostic_message | fault_count | fault_share_percent
+06b_Fault_Code_Recurrence.csv,56,6,diagnostic_code | fault_count | repeat_count | mean_minutes_between_same_fault | median_minutes_between_same_fault | minimum_minutes_between_same_fault
+06c_Fault_Code_Impact.csv,68,9,diagnostic_code | fault_occurrences | episodes | average_risk_score | high_risk_occurrences | moderate_risk_occurrences | low_risk_occurrences | high_risk_share_percent | risk_association_score
+06d_Fault_Code_Interpretation.csv,68,20,diagnostic_code | fault_occurrences | episodes | average_risk_score | high_risk_share_percent | high_risk_episode_count | average_entry_position | repeated_loop_count | most_common_next_fault | most_common_next_fault_count | strongest_progression_to | strongest_progression_risk_score | transitions_into_high_risk_episodes | high_risk_lead_in_episodes | lead_in_average_risk_score | high_risk_next_fault | dominant_signal | diagnostic_message | operational_role | investigation_priority_score
+07_Fault_PreFault_Context.csv,2449,15,event_id | event_timestamp | source_file | signal | severity | diagnostic_code | diagnostic_message | context_timestamp | execution_state | operating_mode | availability | emergency_stop | movement_state | active_program | context_lag_seconds
+07b_Fault_PreFault_Profile.csv,3,3,execution_state | fault_count | fault_share_percent
+07c_Fault_Execution.csv,4,3,execution_state | fault_count | fault_share_percent
+07d_Fault_Execution_Profile.csv,4,2,execution_state | fault_count
+07e_Fault_Mode.csv,4,3,operating_mode | fault_count | fault_share_percent
+07f_Fault_Mode_Profile.csv,4,2,operating_mode | fault_count
+07g_Fault_State_Code.csv,98,4,execution_state | diagnostic_code | diagnostic_message | fault_count
+07h_Fault_State_Code_Profile.csv,0,4,execution_state | diagnostic_code | diagnostic_message | fault_count
+08_Fault_Risk_Association.csv,10,9,first_fault_code | episode_count | total_faults | average_faults | average_duration_minutes | average_risk_score | high_risk_episodes | high_risk_share_percent | early_warning_score
+08b_Fault_Investigation_Priority.csv,30,10,diagnostic_code | fault_occurrences | episodes | average_risk_score | high_risk_share_percent | high_risk_episode_count | repeated_loop_count | most_common_next_fault | operational_role | investigation_priority_score
+08c_High_Risk_Faults.csv,64,5,diagnostic_code | transitions_into_high_risk | episodes | average_risk_score | most_common_next_fault
+08d_High_Risk_Entry_Faults.csv,13,3,diagnostic_code | high_risk_episode_count | average_entry_position
+08e_High_Risk_Transitions.csv,25,5,previous_fault_code | diagnostic_code | transition_count | previous_fault_total | transition_probability_percent
+08f_Known_State_Fault_Intensity.csv,3,9,execution_state | state_periods | duration_seconds | duration_hours | fault_count | faults_per_hour | fault_share_percent | duration_share_percent | relative_fault_intensity
+08g_Fault_Position_Risk.csv,253,5,sequence_position | risk_category | fault_occurrences | episodes | average_risk_score
+09_Fault_Progression_Paths.csv,284,10,diagnostic_code | next_fault_code | transition_count | episodes | average_risk_score | high_risk_transitions | moderate_risk_transitions | low_risk_transitions | high_risk_share_percent | progression_risk_score
+09b_Fault_Transitions.csv,284,5,previous_fault_code | diagnostic_code | transition_count | previous_fault_total | transition_probability_percent
+09c_Fault_Loops.csv,33,10,diagnostic_code | next_fault_code | transition_count | episodes | average_risk_score | high_risk_transitions | moderate_risk_transitions | low_risk_transitions | high_risk_share_percent | progression_risk_score
+09d_Fault_Escalation.csv,11,5,unique_fault_codes | episode_count | total_faults | average_faults_per_episode | average_duration_minutes
+10_Fault_Episode_First_Fault.csv,23,3,diagnostic_code | episode_start_count | episode_start_share_percent
+10b_Fault_Density_By_State.csv,3,8,execution_state | state_periods | duration_seconds | duration_hours | fault_count | faults_per_hour | fault_share_percent | duration_share_percent
+10c_Fault_Mode_Code.csv,110,4,operating_mode | diagnostic_code | diagnostic_message | fault_count

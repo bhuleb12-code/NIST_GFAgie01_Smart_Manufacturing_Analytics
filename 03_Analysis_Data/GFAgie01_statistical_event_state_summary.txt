@@ -1,0 +1,66 @@
+======================================================================
+GFAgie01 STATISTICAL EVENT / STATE ANALYSIS
+======================================================================
+
+ANALYTICAL PURPOSE
+----------------------------------------------------------------------
+This analysis evaluates statistical associations between machine-state signals and machine availability.
+Chi-square tests are used for categorical association, while Cramer's V is used as the effect-size measure.
+Statistical association does not establish causality.
+
+STATE / AVAILABILITY ASSOCIATIONS
+----------------------------------------------------------------------
+   signal  observations  chi_square  degrees_of_freedom  p_value  cramers_v effect_interpretation  statistically_significant  bonferroni_adjusted_p_value  significant_after_bonferroni
+    logic             6        3.75                   4 0.440896   0.790569           Very strong                      False                          1.0                         False
+    servo             4        2.00                   2 0.367879   0.707107           Very strong                      False                          1.0                         False
+    comms             4        2.00                   2 0.367879   0.707107           Very strong                      False                          1.0                         False
+pneumatic             4        2.00                   2 0.367879   0.707107           Very strong                      False                          1.0                         False
+hydraulic             4        2.00                   2 0.367879   0.707107           Very strong                      False                          1.0                         False
+   motion             4        2.00                   2 0.367879   0.707107           Very strong                      False                          1.0                         False
+   system             8        2.00                   4 0.735759   0.500000           Very strong                      False                          1.0                         False
+execution             6        1.50                   3 0.682270   0.500000           Very strong                      False                          1.0                         False
+
+STRONGEST ASSOCIATIONS
+----------------------------------------------------------------------
+   signal  chi_square  p_value  cramers_v effect_interpretation  significant_after_bonferroni
+    logic        3.75 0.440896   0.790569           Very strong                         False
+    servo        2.00 0.367879   0.707107           Very strong                         False
+    comms        2.00 0.367879   0.707107           Very strong                         False
+pneumatic        2.00 0.367879   0.707107           Very strong                         False
+hydraulic        2.00 0.367879   0.707107           Very strong                         False
+   motion        2.00 0.367879   0.707107           Very strong                         False
+   system        2.00 0.735759   0.500000           Very strong                         False
+execution        1.50 0.682270   0.500000           Very strong                         False
+
+ESTOP / AVAILABILITY ASSOCIATION
+----------------------------------------------------------------------
+ observations  chi_square  degrees_of_freedom  p_value  cramers_v effect_interpretation  statistically_significant
+         4804 4795.515686                   1      0.0   0.999117           Very strong                       True
+
+MACHINE STATE TRANSITION STATISTICS
+----------------------------------------------------------------------
+   signal  total_transition_events  distinct_transition_types  maximum_transition_frequency  mean_transition_frequency  transition_concentration_percent
+     line                   292443                     189960                          1473                   1.539498                          0.503688
+    logic                     6743                         15                          1727                 449.533333                         25.611746
+execution                     6702                         11                          1446                 609.272727                         21.575649
+     mode                     6054                         14                           866                 432.428571                         14.304592
+   system                     4488                         11                          1497                 408.000000                         33.355615
+  program                     3717                        118                           360                  31.500000                          9.685230
+hydraulic                     3567                          4                          1767                 891.750000                         49.537426
+pneumatic                     3543                          4                          1755                 885.750000                         49.534293
+    comms                     3537                          4                          1752                 884.250000                         49.533503
+     move                     3527                          4                          1763                 881.750000                         49.985824
+    servo                     3451                          4                          1709                 862.750000                         49.521878
+   motion                     3355                          4                          1661                 838.750000                         49.508197
+
+SYNCHRONIZED TRANSITION STATISTICS
+----------------------------------------------------------------------
+ synchronized_windows  mean_transitions_per_window  median_transitions_per_window  maximum_transitions_per_window  mean_window_duration_seconds  median_window_duration_seconds
+                11775                    28.999745                            5.0                           80748                     10.304267                        0.160489
+
+INTERPRETATION GUIDANCE
+----------------------------------------------------------------------
+A low p-value indicates evidence against independence between the machine-state signal and availability.
+Cramer's V measures the strength of the categorical association independently of sample size.
+The Bonferroni-adjusted results provide a conservative correction for the multiple signal-level tests.
+These results identify statistical relationships, not causal mechanisms.

@@ -1,0 +1,92 @@
+======================================================================
+GFAgie01 AVAILABILITY EVENT RECONCILIATION & DURATION ANALYSIS
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+Raw records analysed        : 9,640,442
+Invalid timestamps removed  : 0
+Availability records        : 4,866
+
+AVAILABILITY EVENTS
+----------------------------------------------------------------------
+Total availability events   : 3,652
+LOSS events                 : 1,826
+RECOVERY events             : 1,826
+Complete episodes           : 1,825
+
+STEP 26 RECONCILIATION
+----------------------------------------------------------------------
+Step 26 records             : 2
+Step 28 events              : 3,652
+Step 26 count comparison    : MISMATCH
+
+EVENT INTEGRITY
+----------------------------------------------------------------------
+                              test  status
+ All availability timestamps valid  PASSED
+ LOSS and RECOVERY counts balanced  PASSED
+Every LOSS has a matching RECOVERY WARNING
+Every RECOVERY has a matching LOSS WARNING
+    All episode durations positive  PASSED
+        Episodes equal LOSS events WARNING
+
+AVAILABILITY DURATION STATISTICS
+----------------------------------------------------------------------
+                    metric        value
+             episode_count 1.825000e+03
+     mean_duration_seconds 1.167826e+04
+   median_duration_seconds 1.201160e+02
+  minimum_duration_seconds 6.000300e+01
+  maximum_duration_seconds 8.948964e+06
+standard_deviation_seconds 2.527125e+05
+      q25_duration_seconds 1.146700e+02
+      q75_duration_seconds 1.201260e+02
+ total_unavailable_seconds 2.131282e+07
+   total_unavailable_hours 5.920227e+03
+
+AVAILABILITY DURATION DISTRIBUTION
+----------------------------------------------------------------------
+duration_category  episode_count  episode_share_percent
+         <= 1 sec              0               0.000000
+          1-5 sec              0               0.000000
+         5-10 sec              0               0.000000
+        10-30 sec              0               0.000000
+        30-60 sec              0               0.000000
+          1-5 min           1559              85.424658
+         5-10 min            202              11.068493
+        10-30 min              5               0.273973
+        30-60 min              2               0.109589
+         > 60 min             57               3.123288
+
+TOP 20 LONGEST UNAVAILABLE EPISODES
+----------------------------------------------------------------------
+ availability_episode_id  loss_event_id  recovery_event_id                   loss_timestamp               recovery_timestamp  unavailable_duration_seconds  unavailable_duration_minutes
+                      38             76                 77 2016-06-16 18:11:28.103837+00:00 2016-09-28 08:00:51.874000+00:00                  8.948964e+06                 149149.396169
+                    1595           3190               3191 2016-11-09 21:11:27.034000+00:00 2017-01-17 09:45:30.193000+00:00                  5.920443e+06                  98674.052650
+                    1617           3234               3235 2017-01-17 12:00:54.350000+00:00 2017-01-24 17:33:55.519000+00:00                  6.247812e+05                  10413.019483
+                    1276           2552               2553 2016-11-01 19:34:28.528000+00:00 2016-11-07 09:13:13.129000+00:00                  4.811246e+05                   8018.743350
+                     551           1102               1103 2016-10-14 13:56:15.917000+00:00 2016-10-19 08:48:17.618000+00:00                  4.135217e+05                   6892.028350
+                     237            474                475 2016-10-06 19:22:43.835000+00:00 2016-10-11 08:40:08.749000+00:00                  3.934449e+05                   6557.415233
+                      43             86                 87 2016-09-30 20:20:15.218000+00:00 2016-10-04 17:53:56.210000+00:00                  3.368210e+05                   5613.683200
+                    1107           2214               2215 2016-10-27 20:27:07.132000+00:00 2016-10-31 09:20:40.302000+00:00                  3.056132e+05                   5093.552833
+                       5             10                 11 2016-05-06 14:00:57.460633+00:00 2016-05-09 11:46:40.344529+00:00                  2.511429e+05                   4185.714732
+                      22             44                 45 2016-05-27 19:17:38.592220+00:00 2016-05-30 12:37:25.631843+00:00                  2.351870e+05                   3919.783994
+                      34             68                 69 2016-06-10 19:37:43.169846+00:00 2016-06-13 12:18:38.770059+00:00                  2.328556e+05                   3880.926670
+                      29             58                 59 2016-06-03 19:04:00.394359+00:00 2016-06-06 11:29:38.237949+00:00                  2.319378e+05                   3865.630727
+                      15             30                 31 2016-05-20 20:17:09.040980+00:00 2016-05-23 09:58:25.640860+00:00                  2.220766e+05                   3701.276665
+                      10             20                 21 2016-05-13 20:57:23.294381+00:00 2016-05-16 08:35:00.627138+00:00                  2.146573e+05                   3577.622213
+                      32             64                 65 2016-06-08 17:15:42.169671+00:00 2016-06-09 17:39:44.387834+00:00                  8.784222e+04                   1464.036969
+                      33             66                 67 2016-06-09 18:18:33.658966+00:00 2016-06-10 18:40:45.861118+00:00                  8.773220e+04                   1462.203369
+                       9             18                 19 2016-05-12 19:49:39.710782+00:00 2016-05-13 17:24:39.373664+00:00                  7.769966e+04                   1294.994381
+                      12             24                 25 2016-05-17 13:18:29.506759+00:00 2016-05-18 08:15:08.372217+00:00                  6.819887e+04                   1136.647758
+                      26             52                 53 2016-06-01 15:11:55.840111+00:00 2016-06-02 09:22:19.165382+00:00                  6.542333e+04                   1090.388755
+                       7             14                 15 2016-05-10 20:16:36.531711+00:00 2016-05-11 14:20:32.367889+00:00                  6.503584e+04                   1083.930603
+
+INTERPRETATION NOTE
+----------------------------------------------------------------------
+Step 29 treats an availability LOSS followed by a subsequent availability RECOVERY as one complete unavailability episode. The elapsed time between those events is interpreted as the duration of the unavailable episode.
+
+The Step 26 and Step 28 record counts are reported separately because a numerical mismatch does not by itself establish that either step is incorrect. The underlying definitions and aggregation levels must be examined before the datasets are treated as equivalent.
+
+The availability duration analysis describes observed temporal behaviour. It does not establish the cause of availability losses or recoveries.

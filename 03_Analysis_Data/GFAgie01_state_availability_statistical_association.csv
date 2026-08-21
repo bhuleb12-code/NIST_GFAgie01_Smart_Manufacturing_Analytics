@@ -1,0 +1,9 @@
+signal,observations,chi_square,degrees_of_freedom,p_value,cramers_v,effect_interpretation,statistically_significant,bonferroni_adjusted_p_value,significant_after_bonferroni
+logic,6,3.7500000000000004,4,0.44089552967916934,0.7905694150420949,Very strong,False,1.0,False
+servo,4,2.0,2,0.36787944117144245,0.7071067811865476,Very strong,False,1.0,False
+comms,4,2.0,2,0.36787944117144245,0.7071067811865476,Very strong,False,1.0,False
+pneumatic,4,2.0,2,0.36787944117144245,0.7071067811865476,Very strong,False,1.0,False
+hydraulic,4,2.0,2,0.36787944117144245,0.7071067811865476,Very strong,False,1.0,False
+motion,4,2.0,2,0.36787944117144245,0.7071067811865476,Very strong,False,1.0,False
+system,8,2.0,4,0.7357588823428847,0.5,Very strong,False,1.0,False
+execution,6,1.5,3,0.6822703303362125,0.5,Very strong,False,1.0,False

@@ -1,0 +1,8 @@
+metric,step26_value,step28_value,step29_value,status
+raw_event_records,,9640442.0,9640442,REFERENCE
+availability_events,2.0,3652.0,3652,MISMATCH
+availability_loss_events,,1826.0,1826,CALCULATED
+availability_recovery_events,,1826.0,1826,CALCULATED
+complete_availability_episodes,2.0,1826.0,1825,WARNING
+unmatched_loss_events,,,1,WARNING
+unmatched_recovery_events,,,1,WARNING

@@ -1,0 +1,44 @@
+======================================================================
+GFAgie01 PRECURSOR ALERT READINESS & PRIORITISATION ANALYSIS
+STEP 36
+======================================================================
+
+Precursor records analysed       : 1,151,388
+Sequence records analysed        : 1,150,264
+Unique LOSS events               : 1,823
+LOSS events with first warning   : 1,823
+First-warning coverage           : 100.00%
+
+Median first-warning lead        : 246.590 seconds
+Mean first-warning lead          : 215.954 seconds
+
+Median warning evidence depth    : 67.000
+Mean warning evidence depth      : 87.099
+
+Top alert-readiness signal       : cnc_temp
+Top signal readiness score       : 0.8449
+Top signal LOSS coverage         : 92.38%
+
+Top alert-readiness pattern      : logic -> pneumatic -> hydraulic
+Top pattern readiness score      : 0.7032
+Top pattern LOSS coverage        : 50.80%
+Top pattern median lead          : 250.012 seconds
+
+Best warning window              : 300.0 seconds
+Best window LOSS coverage        : 100.00%
+Best window readiness score      : 0.5807
+
+OPERATIONAL ALERT PRIORITY DISTRIBUTION
+----------------------------------------------------------------------
+Critical priority LOSS events    : 1,388
+High priority LOSS events        : 154
+Moderate priority LOSS events    : 158
+Low priority LOSS events         : 89
+Immediate/limited-lead events    : 34
+
+Integrity failures               : 0
+Integrity warnings               : 0
+
+======================================================================
+STEP 36 COMPLETE
+======================================================================

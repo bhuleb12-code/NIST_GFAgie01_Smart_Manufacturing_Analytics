@@ -1,0 +1,6 @@
+operational_alert_priority,loss_event_count,mean_first_warning_lead_seconds,median_first_warning_lead_seconds,mean_warning_evidence_depth,mean_alert_readiness_score,loss_event_share_percent,priority_rank
+CRITICAL PRIORITY,1388,256.33915,254.632,87.637608,0.82373,76.138234,1
+HIGH PRIORITY,154,179.071403,206.275,86.155844,0.708191,8.447614,2
+MODERATE PRIORITY,158,52.359388,48.065,74.14557,0.586804,8.667032,3
+LOW PRIORITY,89,20.327461,20.4,100.292135,0.587431,4.882063,4
+IMMEDIATE / LIMITED LEAD,34,6.650206,7.787,95.058824,0.599171,1.865058,5
