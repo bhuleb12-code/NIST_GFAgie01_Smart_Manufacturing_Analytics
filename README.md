@@ -1,46 +1,102 @@
-# NIST Smart Manufacturing Systems (SMS) Test Bed
+# NIST GFAgie01 Smart Manufacturing Analytics
 
-The NIST Smart Manufacturing Systems (SMS) Test Bed is physically located in Gaithersburg MD USA. The SMS Test Bed is comprised of three major components:
+## Overview
 
-1. Computer-Aided Technologies (CAx) Lab
-2. Manufacturing Lab
-3. Data publication web services
+A Python-based smart manufacturing analytics project using telemetry from the **NIST Smart Manufacturing Test Bed**, focused on the **GFAgie01** manufacturing asset.
 
-This repository contains all technology developed, configurations utilized, and data gathered by the SMS Test Bed. Please visit the [SMS Test Bed Information Page](http://smstestbed.nist.gov) for more information about the test bed.
+The project investigates how machine events and time-series signals can be transformed into operational intelligence for understanding **faults, availability losses, precursor conditions, early warnings, and predictive alerts**.
 
-## Repository Description
+The workflow combines **Python data engineering and statistical analysis** with **Tableau visualization**.
 
-Below is an overview of the organization of this repository.
+## Research Focus
 
-```
-+---mtconnect (current MTConnect adapter and agent build and configuration)
-+---raw (raw unprocessed data collected in the test bed)
-+---tdp (Technical Data Packages)
-+---README.md (this documentation)
-```
+The project examines:
 
-## Contacts
+- Machine events and operating states
+- Fault occurrence, recurrence, and progression
+- Machine-state transitions
+- Availability losses and recovery
+- Precursor signals preceding availability loss
+- Early-warning patterns
+- Predictive discrimination
+- Predictive alert validation
+- Temporal out-of-sample validation
 
-[Thomas Hedberg](https://www.nist.gov/people/thomas-hedberg) and [Moneer Helu](https://www.nist.gov/people/moneer-helu) are the Coorindators of the SMS Test Bed. 
+## Analytical Pipeline
 
-For general questions, please send an email to smstestbed@nist.gov.
+Raw Telemetry
+    ->
+Data Profiling and Machine Timeline
+    ->
+Event and Fault Analysis
+    ->
+Machine State and Statistical Analysis
+    ->
+Availability and Loss Analysis
+    ->
+Precursor and Early-Warning Analysis
+    ->
+Predictive Alert Validation
+    ->
+Temporal Out-of-Sample Validation
+    ->
+Final Tableau Datasets
+    ->
+Tableau Visualization
 
-## Disclaimers
+The project contains **41 analytical stages**, progressing from raw telemetry profiling to predictive validation and final visualization.
 
-### Use of NIST Information
+## Project Structure
 
-These World Wide Web pages are provided as a public service by the National Institute of Standards and Technology (NIST). With the exception of material marked as copyrighted, information presented on these pages is considered public information and may be distributed or copied. Use of appropriate byline/photo/image credits is requested.
+NIST_GFAgie01_Smart_Manufacturing_Analytics/
+|
+|-- 01-41 Analytical Python Scripts
+|-- 03_Analysis_Data/
+|-- 04_Final_Datasets/
+|-- Tableau/
+|-- GFAgie01 Smart Manufacturing Analytics.twb
+`-- GFAgie01 Smart Manufacturing Analytics.twbx
 
-###  Software Disclaimer
+## Technology Stack
 
-The use of any software or hardware by the project does not imply a recommendation or endorsement by NIST.
+**Analysis:** Python, pandas, NumPy, statistical and time-series analysis
 
-The use of the project results in other software or hardware products does not imply a recommendation or endorsement by NIST of those products.
+**Visualization:** Tableau
 
-We would appreciate acknowledgement if any of the project results are used, however, the use of the NIST logo is not allowed.
+**Version Control:** Git and GitHub
 
-NIST-developed software is provided by NIST as a public service. You may use, copy and distribute copies of the software in any medium, provided that you keep intact this entire notice. You may improve, modify and create derivative works of the software or any portion of the software, and you may copy and distribute such modifications or works. Modified works should carry a notice stating that you changed the software and should note the date and nature of any such change. Please explicitly acknowledge the National Institute of Standards and Technology as the source of the software.
+**Data Source:** NIST Smart Manufacturing Test Bed / MTConnect telemetry
 
-NIST-developed software is expressly provided “AS IS.” NIST MAKES NO WARRANTY OF ANY KIND, EXPRESS, IMPLIED, IN FACT OR ARISING BY OPERATION OF LAW, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT AND DATA ACCURACY. NIST NEITHER REPRESENTS NOR WARRANTS THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT ANY DEFECTS WILL BE CORRECTED. NIST DOES NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDING THE USE OF THE SOFTWARE OR THE RESULTS THEREOF, INCLUDING BUT NOT LIMITED TO THE CORRECTNESS, ACCURACY, RELIABILITY, OR USEFULNESS OF THE SOFTWARE.
+## Research Contribution
 
-You are solely responsible for determining the appropriateness of using and distributing the software and you assume all risks associated with its use, including but not limited to the risks and costs of program errors, compliance with applicable laws, damage to or loss of data, programs or equipment, and the unavailability or interruption of operation. This software is not intended to be used in any situation where a failure could cause risk of injury or damage to property. The software developed by NIST employees is not subject to copyright protection within the United States.
+The project demonstrates a progression from **machine telemetry to operational intelligence**:
+
+Telemetry -> Data Engineering -> Statistical Analysis
+-> Fault and Availability Analysis -> Precursor Detection
+-> Early Warning -> Predictive Validation -> Visualization
+
+This approach demonstrates how industrial time-series data can be analysed to investigate machine reliability, operational risk, availability loss, and potential predictive-maintenance applications.
+
+## Project Status
+
+**Analytical pipeline completed and consolidated for visualization.**
+
+The project includes the analytical scripts, derived datasets, predictive validation outputs, Tableau artifacts, and Git version history.
+
+## Author
+
+**Blessing Taurai Chikowore**
+
+Business & Systems Analyst | Data Analytics | Smart Manufacturing Analytics
+
+## Data Source
+
+This project uses data from the **NIST Smart Manufacturing Systems (SMS) Test Bed**.
+
+**Original NIST repository:**
+
+https://github.com/usnistgov/smstestbed
+
+**Analytical project repository:**
+
+https://github.com/bhuleb12-code/NIST_GFAgie01_Smart_Manufacturing_Analytics
