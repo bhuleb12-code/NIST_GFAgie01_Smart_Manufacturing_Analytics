@@ -6,7 +6,7 @@ A Python-based smart manufacturing analytics project using telemetry from the **
 
 The project investigates how machine events and time-series signals can be transformed into operational intelligence for understanding **faults, availability losses, precursor conditions, early warnings, and predictive alerts**.
 
-The workflow combines **Python data engineering and statistical analysis** with **Tableau visualization**.
+The workflow combines **Python-based data engineering**, **Apache Spark and Databricks** for scalable data processing and analytics, statistical and time-series analysis, and **Tableau for visualization**.
 
 ## Research Focus
 
@@ -59,7 +59,7 @@ NIST_GFAgie01_Smart_Manufacturing_Analytics/
 
 ## Technology Stack
 
-**Analysis:** Python, pandas, NumPy, statistical and time-series analysis
+**Analysis:** Python, pandas, NumPy, Apache Spark, Databricks, statistical and time-series analysis
 
 **Visualization:** Tableau
 
