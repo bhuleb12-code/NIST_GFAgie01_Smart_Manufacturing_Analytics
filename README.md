@@ -24,16 +24,16 @@ The project examines:
 
 ## Analytical Pipeline
 
-- Raw Telemetry
-- Data Profiling & Machine Timeline
-- Event & Fault Analysis
-- Machine State & Statistical Analysis
-- Availability & Loss Analysis
-- Precursor & Early-Warning Analysis
-- Predictive Alert Validation
-- Temporal Out-of-Sample Validation
-- Final Tableau Datasets
-- Tableau Visualizatio
+1. **Raw Telemetry**
+2. **Data Profiling & Machine Timeline**
+3. **Event & Fault Analysis**
+4. **Machine State & Statistical Analysis**
+5. **Availability & Loss Analysis**
+6. **Precursor & Early-Warning Analysis**
+7. **Predictive Alert Validation**
+8. **Temporal Out-of-Sample Validation**
+9. **Final Tableau Datasets**
+10. **Tableau Visualization**
 
 The project contains **41 analytical stages**, progressing from raw telemetry profiling to predictive validation and final visualization.
 
