@@ -24,7 +24,7 @@ The project examines:
 
 ## Analytical Pipeline
 
-1. **Raw Telemetry**
+1. Raw Telemetry
 2. **Data Profiling & Machine Timeline**
 3. **Event & Fault Analysis**
 4. **Machine State & Statistical Analysis**
