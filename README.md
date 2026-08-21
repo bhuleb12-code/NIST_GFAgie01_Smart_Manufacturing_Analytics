@@ -46,16 +46,6 @@ Tableau Visualization
 
 The project contains **41 analytical stages**, progressing from raw telemetry profiling to predictive validation and final visualization.
 
-## Project Structure
-
-NIST_GFAgie01_Smart_Manufacturing_Analytics/
-|
-|-- 01-41 Analytical Python Scripts
-|-- 03_Analysis_Data/
-|-- 04_Final_Datasets/
-|-- Tableau/
-|-- GFAgie01 Smart Manufacturing Analytics.twb
-`-- GFAgie01 Smart Manufacturing Analytics.twbx
 
 ## Technology Stack
 
