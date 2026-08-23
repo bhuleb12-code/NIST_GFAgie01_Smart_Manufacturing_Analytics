@@ -1,0 +1,927 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0708.1337                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='becdeaba41a20d72ad8eb32818a3919662c4ce9e21315de993c05f678696b6a5' _.fcp.WorkbookFingerprinting.true...creator-author-id='becdeaba41a20d72ad8eb32818a3919662c4ce9e21315de993c05f678696b6a5' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='becdeaba41a20d72ad8eb32818a3919662c4ce9e21315de993c05f678696b6a5' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='becdeaba41a20d72ad8eb32818a3919662c4ce9e21315de993c05f678696b6a5' original-version='18.1' source-build='2026.2.1 (20262.26.0708.1337)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='32_fleet_downtime_financial_impact' inline='true' name='federated.19a7qbt0q98chx1gn4l4b1qjxhfn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='32_fleet_downtime_financial_impact' name='textscan.02n717u1b8h0td1ekzesw0mp8fnr'>
+            <connection class='textscan' directory='C:/Users/Hp/Desktop/NM/Client Assignments/01_Operational_Performance' filename='32_fleet_downtime_financial_impact.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.02n717u1b8h0td1ekzesw0mp8fnr' name='32_fleet_downtime_financial_impact.csv' table='[32_fleet_downtime_financial_impact#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='metric' ordinal='0' />
+            <column datatype='string' name='value' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[32_fleet_downtime_financial_impact.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>metric</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[metric]</local-name>
+            <parent-name>[32_fleet_downtime_financial_impact.csv]</parent-name>
+            <remote-alias>metric</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[value]</local-name>
+            <parent-name>[32_fleet_downtime_financial_impact.csv]</parent-name>
+            <remote-alias>value</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='32_fleet_downtime_financial_impact.csv' datatype='table' name='[__tableau_internal_object_id__].[32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208]' role='measure' type='quantitative' />
+      <column caption='Metric' datatype='string' name='[metric]' role='dimension' type='nominal' />
+      <column caption='Value' datatype='string' name='[value]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Hp/AppData/Local/Temp/TableauTemp/#TableauTemp_0ujlz680i3chmi18kb1w80vh8l3h.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/23/2026 12:02:50 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>metric</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[metric]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>metric</remote-alias>
+              <ordinal>0</ordinal>
+              <family>32_fleet_downtime_financial_impact.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>value</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[value]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>value</remote-alias>
+              <ordinal>1</ordinal>
+              <family>32_fleet_downtime_financial_impact.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='32_fleet_downtime_financial_impact.csv' id='32_fleet_downtime_financial_impact.csv_856A02150B7043AD9552527AEFBFD208'>
+            <properties context=''>
+              <relation connection='textscan.02n717u1b8h0td1ekzesw0mp8fnr' name='32_fleet_downtime_financial_impact.csv' table='[32_fleet_downtime_financial_impact#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='metric' ordinal='0' />
+                  <column datatype='string' name='value' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='32_fleet_machine_financial_impact' inline='true' name='federated.080oong0fbul8g1aucmz612pc9kw' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='32_fleet_machine_financial_impact' name='textscan.16wpxsb07mkzge1a0shie12qfe1h'>
+            <connection class='textscan' directory='C:/Users/Hp/Desktop/NM/Client Assignments/01_Operational_Performance' filename='32_fleet_machine_financial_impact.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.16wpxsb07mkzge1a0shie12qfe1h' name='32_fleet_machine_financial_impact.csv' table='[32_fleet_machine_financial_impact#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='machine' ordinal='0' />
+            <column datatype='integer' name='downtime_episodes' ordinal='1' />
+            <column datatype='real' name='downtime_hours' ordinal='2' />
+            <column datatype='real' name='fleet_downtime_share_percent' ordinal='3' />
+            <column datatype='real' name='conservative_capacity_exposure' ordinal='4' />
+            <column datatype='real' name='base_capacity_exposure' ordinal='5' />
+            <column datatype='real' name='high_capacity_exposure' ordinal='6' />
+            <column datatype='integer' name='priority_rank' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>machine</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[machine]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>machine</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>downtime_episodes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[downtime_episodes]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>downtime_episodes</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>downtime_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[downtime_hours]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>downtime_hours</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fleet_downtime_share_percent</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fleet_downtime_share_percent]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>fleet_downtime_share_percent</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>conservative_capacity_exposure</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[conservative_capacity_exposure]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>conservative_capacity_exposure</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>base_capacity_exposure</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[base_capacity_exposure]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>base_capacity_exposure</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>high_capacity_exposure</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[high_capacity_exposure]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>high_capacity_exposure</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>priority_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[priority_rank]</local-name>
+            <parent-name>[32_fleet_machine_financial_impact.csv]</parent-name>
+            <remote-alias>priority_rank</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='32_fleet_machine_financial_impact.csv' datatype='table' name='[__tableau_internal_object_id__].[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]' role='measure' type='quantitative' />
+      <column caption='Base Capacity Exposure' datatype='real' name='[base_capacity_exposure]' role='measure' type='quantitative' />
+      <column caption='Conservative Capacity Exposure' datatype='real' name='[conservative_capacity_exposure]' role='measure' type='quantitative' />
+      <column caption='Downtime Episodes' datatype='integer' name='[downtime_episodes]' role='measure' type='quantitative' />
+      <column caption='Downtime Hours' datatype='real' name='[downtime_hours]' role='measure' type='quantitative' />
+      <column caption='Fleet Downtime Share Percent' datatype='real' name='[fleet_downtime_share_percent]' role='measure' type='quantitative' />
+      <column caption='High Capacity Exposure' datatype='real' name='[high_capacity_exposure]' role='measure' type='quantitative' />
+      <column caption='Machine' datatype='string' name='[machine]' role='dimension' type='nominal' />
+      <column caption='Priority Rank' datatype='integer' name='[priority_rank]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Hp/AppData/Local/Temp/TableauTemp/#TableauTemp_0lfigyk0qvsad41filc8c12yye44.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/23/2026 12:03:42 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>machine</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[machine]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>machine</remote-alias>
+              <ordinal>0</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>downtime_episodes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[downtime_episodes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>downtime_episodes</remote-alias>
+              <ordinal>1</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>downtime_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[downtime_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>downtime_hours</remote-alias>
+              <ordinal>2</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fleet_downtime_share_percent</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[fleet_downtime_share_percent]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fleet_downtime_share_percent</remote-alias>
+              <ordinal>3</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>conservative_capacity_exposure</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[conservative_capacity_exposure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>conservative_capacity_exposure</remote-alias>
+              <ordinal>4</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>base_capacity_exposure</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[base_capacity_exposure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>base_capacity_exposure</remote-alias>
+              <ordinal>5</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>high_capacity_exposure</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[high_capacity_exposure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>high_capacity_exposure</remote-alias>
+              <ordinal>6</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>priority_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[priority_rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>priority_rank</remote-alias>
+              <ordinal>7</ordinal>
+              <family>32_fleet_machine_financial_impact.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='32_fleet_machine_financial_impact.csv' id='32_fleet_machine_financial_impact.csv_B1720B3632794B3CA41D758AA5F8F588'>
+            <properties context=''>
+              <relation connection='textscan.16wpxsb07mkzge1a0shie12qfe1h' name='32_fleet_machine_financial_impact.csv' table='[32_fleet_machine_financial_impact#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='machine' ordinal='0' />
+                  <column datatype='integer' name='downtime_episodes' ordinal='1' />
+                  <column datatype='real' name='downtime_hours' ordinal='2' />
+                  <column datatype='real' name='fleet_downtime_share_percent' ordinal='3' />
+                  <column datatype='real' name='conservative_capacity_exposure' ordinal='4' />
+                  <column datatype='real' name='base_capacity_exposure' ordinal='5' />
+                  <column datatype='real' name='high_capacity_exposure' ordinal='6' />
+                  <column datatype='integer' name='priority_rank' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='32_fleet_financial_scenario_analysis' inline='true' name='federated.1do4n4u06uonos1frhuva1tj832r' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='32_fleet_financial_scenario_analysis' name='textscan.1gweylj1fyec0s18wgloi1sw67lm'>
+            <connection class='textscan' directory='C:/Users/Hp/Desktop/NM/Client Assignments/01_Operational_Performance' filename='32_fleet_financial_scenario_analysis.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1gweylj1fyec0s18wgloi1sw67lm' name='32_fleet_financial_scenario_analysis.csv' table='[32_fleet_financial_scenario_analysis#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='scenario' ordinal='0' />
+            <column datatype='real' name='hourly_value_assumption' ordinal='1' />
+            <column datatype='real' name='validated_downtime_hours' ordinal='2' />
+            <column datatype='real' name='estimated_capacity_exposure' ordinal='3' />
+            <column datatype='string' name='interpretation' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>scenario</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[scenario]</local-name>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias>scenario</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hourly_value_assumption</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hourly_value_assumption]</local-name>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias>hourly_value_assumption</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>validated_downtime_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[validated_downtime_hours]</local-name>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias>validated_downtime_hours</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>estimated_capacity_exposure</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[estimated_capacity_exposure]</local-name>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias>estimated_capacity_exposure</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interpretation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[interpretation]</local-name>
+            <parent-name>[32_fleet_financial_scenario_analysis.csv]</parent-name>
+            <remote-alias>interpretation</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='32_fleet_financial_scenario_analysis.csv' datatype='table' name='[__tableau_internal_object_id__].[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]' role='measure' type='quantitative' />
+      <column caption='Estimated Capacity Exposure' datatype='real' name='[estimated_capacity_exposure]' role='measure' type='quantitative' />
+      <column caption='Hourly Value Assumption' datatype='real' name='[hourly_value_assumption]' role='measure' type='quantitative' />
+      <column caption='Interpretation' datatype='string' name='[interpretation]' role='dimension' type='nominal' />
+      <column caption='Scenario' datatype='string' name='[scenario]' role='dimension' type='nominal' />
+      <column caption='Validated Downtime Hours' datatype='real' name='[validated_downtime_hours]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Hp/AppData/Local/Temp/TableauTemp/#TableauTemp_1frhybv122q7pa1fd4e4302poffv.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/23/2026 12:11:00 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>scenario</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[scenario]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>scenario</remote-alias>
+              <ordinal>0</ordinal>
+              <family>32_fleet_financial_scenario_analysis.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hourly_value_assumption</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[hourly_value_assumption]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hourly_value_assumption</remote-alias>
+              <ordinal>1</ordinal>
+              <family>32_fleet_financial_scenario_analysis.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>validated_downtime_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[validated_downtime_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>validated_downtime_hours</remote-alias>
+              <ordinal>2</ordinal>
+              <family>32_fleet_financial_scenario_analysis.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>estimated_capacity_exposure</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[estimated_capacity_exposure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>estimated_capacity_exposure</remote-alias>
+              <ordinal>3</ordinal>
+              <family>32_fleet_financial_scenario_analysis.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>interpretation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[interpretation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>interpretation</remote-alias>
+              <ordinal>4</ordinal>
+              <family>32_fleet_financial_scenario_analysis.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='32_fleet_financial_scenario_analysis.csv' id='32_fleet_financial_scenario_analysis.csv_99C9CF809ECF49749FAEECDDD97E0BE2'>
+            <properties context=''>
+              <relation connection='textscan.1gweylj1fyec0s18wgloi1sw67lm' name='32_fleet_financial_scenario_analysis.csv' table='[32_fleet_financial_scenario_analysis#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='scenario' ordinal='0' />
+                  <column datatype='real' name='hourly_value_assumption' ordinal='1' />
+                  <column datatype='real' name='validated_downtime_hours' ordinal='2' />
+                  <column datatype='real' name='estimated_capacity_exposure' ordinal='3' />
+                  <column datatype='string' name='interpretation' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Capacity Exposure Scenarios'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='32_fleet_financial_scenario_analysis' name='federated.1do4n4u06uonos1frhuva1tj832r' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1do4n4u06uonos1frhuva1tj832r'>
+            <column caption='Estimated Capacity Exposure' datatype='real' name='[estimated_capacity_exposure]' role='measure' type='quantitative' />
+            <column caption='Hourly Value Assumption' datatype='real' name='[hourly_value_assumption]' role='measure' type='quantitative' />
+            <column-instance column='[scenario]' derivation='None' name='[none:scenario:nk]' pivot='key' type='nominal' />
+            <column caption='Scenario' datatype='string' name='[scenario]' role='dimension' type='nominal' />
+            <column-instance column='[estimated_capacity_exposure]' derivation='Sum' name='[sum:estimated_capacity_exposure:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[hourly_value_assumption]' derivation='Sum' name='[sum:hourly_value_assumption:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[validated_downtime_hours]' derivation='Sum' name='[sum:validated_downtime_hours:qk]' pivot='key' type='quantitative' />
+            <column caption='Validated Downtime Hours' datatype='real' name='[validated_downtime_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.1do4n4u06uonos1frhuva1tj832r].[sum:hourly_value_assumption:qk]' />
+              <tooltip column='[federated.1do4n4u06uonos1frhuva1tj832r].[sum:validated_downtime_hours:qk]' />
+              <text column='[federated.1do4n4u06uonos1frhuva1tj832r].[sum:estimated_capacity_exposure:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1do4n4u06uonos1frhuva1tj832r].[none:scenario:nk]</rows>
+        <cols>[federated.1do4n4u06uonos1frhuva1tj832r].[sum:estimated_capacity_exposure:qk]</cols>
+      </table>
+      <simple-id uuid='{FA5EC552-C9A8-41C1-B7DE-87ADD24981BF}' />
+    </worksheet>
+    <worksheet name='Machine Downtime Concentration'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='32_fleet_machine_financial_impact' name='federated.080oong0fbul8g1aucmz612pc9kw' />
+          </datasources>
+          <datasource-dependencies datasource='federated.080oong0fbul8g1aucmz612pc9kw'>
+            <column caption='Downtime Hours' datatype='real' name='[downtime_hours]' role='measure' type='quantitative' />
+            <column caption='Machine' datatype='string' name='[machine]' role='dimension' type='nominal' />
+            <column-instance column='[machine]' derivation='None' name='[none:machine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[downtime_hours]' derivation='Sum' name='[sum:downtime_hours:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.080oong0fbul8g1aucmz612pc9kw].[none:machine:nk]' direction='DESC' using='[federated.080oong0fbul8g1aucmz612pc9kw].[sum:downtime_hours:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.080oong0fbul8g1aucmz612pc9kw].[sum:downtime_hours:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.080oong0fbul8g1aucmz612pc9kw].[none:machine:nk]</rows>
+        <cols>[federated.080oong0fbul8g1aucmz612pc9kw].[sum:downtime_hours:qk]</cols>
+      </table>
+      <simple-id uuid='{BB382D1D-0B91-4F80-89D2-C02497F9E002}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='72'>
+    <window class='worksheet' name='Machine Downtime Concentration'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.080oong0fbul8g1aucmz612pc9kw].[none:machine:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C125BBAF-8D31-4D9C-9C94-516EC7D4792D}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Capacity Exposure Scenarios'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1do4n4u06uonos1frhuva1tj832r].[none:scenario:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5245E222-0170-45B5-B1B1-B615AA237D7D}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='139' name='Capacity Exposure Scenarios' width='192'>
+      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
+      EEqTAAil/R+QGQiBdC6YlwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='119' name='Machine Downtime Concentration' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
